@@ -21,7 +21,9 @@
 
    The Settings button (top left) has the picture folder, "Find in folder now",
    and the hotkeys.
+   
    "Keep map screenshots" will save your map screenshots
+   
    "Find Automatically" will automatically scan the map upon taking a picture
 
 
