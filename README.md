@@ -126,10 +126,12 @@ The acre that his prediction is in will be correct 95% of the time.
 FINAL
 ------------------------------
 This program does not have a built in screenshot function.
-You will need to use "AC Capture Tool" or TownCapture.
+You will need to use an option below:
 
-https://github.com/hey-Ed/AC-Capture-Tool/releases - AC Capture Tool by Ed (better for the most consistent screenshots)
-https://www.speedrun.com/accf/resources/sdpj5 - TownCapture by esmie
+
+[AC Capture Tool by Ed](https://github.com/hey-Ed/AC-Capture-Tool/releases) - Better for more consistent screenshots
+
+[TownCapture by esmie](https://www.speedrun.com/accf/resources/sdpj5) - The og
 
 
 
