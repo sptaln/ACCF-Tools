@@ -4,9 +4,9 @@
 
    **JINGLE MODE**   -   Find the acre Jingle will be in from a map screenshot & axe info
    
-   **ACRE VIEWER**   -   Look at every acre and square for hybrid flowers. Has a golden watering can mode
+   **ACRE VIEWER**   -   Ability to zoom into acres and view their individual tiles. Has a golden watering can mode
    
-   **FLOWER MANAGER**  -  Note which flowers are occupying acres
+   **FLOWER MANAGER**  -  Note which flowers are occupying acres. Useful for hybrid flowers.
 
 ------------------------------------------------------------------------------
  START
