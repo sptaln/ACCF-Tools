@@ -14,7 +14,7 @@
    1. Extract the whole zip, then double-click "ACCF Tools.exe".
 
    2. Python 3.10 or newer must be installed (python.org). The first run
-      installs numpy and pillow for you (internet needed, about a minute).
+      installs numpy and pillow for you.
 
    3. Have AC Capture Tool or TownCapture automatically saving images and
        have the directory set to: ACCF Tools/screenshot_here
