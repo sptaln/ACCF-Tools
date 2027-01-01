@@ -121,6 +121,7 @@ April 17th 2022 > 2:00pm - 2:20pm
 
 The red circle is only a prediction, it will not always be accurate.
 The acre that his prediction is in will be correct 95% of the time.
+If jingle is not in the predicted acre, he should always be on the same row.
 
 ------------------------------
 FINAL
@@ -139,7 +140,5 @@ You will need to use an option below:
 DOWNLOAD
 -------------------
 [Latest Release](https://github.com/sptaln/ACCF-Tools/releases/latest)
-If jingle is not in the predicted acre, he should always be on the same row.
 
 Tell me if you find any bugs or get an unseeded map inside of the correct timezone Ty
------------------
