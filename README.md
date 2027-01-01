@@ -16,15 +16,17 @@
    2. Python 3.10 or newer must be installed (python.org). The first run
       installs numpy and pillow for you (internet needed, about a minute).
 
-   3. Have TownCapture automatically saving images and have the directory set to: ACCF Tools/screenshot_here
-       Make sure that it gives a clean enough screenshot
+   3. Have AC Capture Tool or TownCapture automatically saving images and
+       have the directory set to: ACCF Tools/screenshot_here
+       Make sure that it gives a clean enough screenshot.
+      
 
    The Settings button (top left) has the picture folder, "Find in folder now",
    and the hotkeys.
    
-   "Keep map screenshots" will save your map screenshots
+   "Keep map screenshots" will save your map screenshots.
    
-   "Find Automatically" will automatically scan the map upon taking a picture
+   "Find Automatically" will automatically scan the map upon taking a picture.
 
 
 ------------------------------------------------------------------------------
