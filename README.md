@@ -121,11 +121,10 @@ April 17th 2022 > 2:00pm - 2:20pm
 
 The red circle is only a prediction, it will not always be accurate.
 The acre that his prediction is in will be correct 95% of the time.
---------------------------------
 
 ------------------------------
 FINAL
-
+------------------------------
 This program does not have a built in screenshot function.
 You will need to use "AC Capture Tool" or TownCapture.
 
