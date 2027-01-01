@@ -106,19 +106,39 @@
  USEFUL NOTES
 ------------------------------------------------------------------------------
 Data files include all the supported seeds in the program, which are:
-
+```
 December 24th 2020 > 8:00pm - 8:30pm
-December 17th 2020 > 8:20pm - 8:50pm (jingle will move positions upon going to dec 24. he might stay in the same row(?))
+
+December 17th 2020 > 8:20pm - 8:50pm
+
 December 24th 2000 > 8:00pm - 8:30pm
+
 August 30th 2024 > 5:00pm - 5:20pm
+
 April 17th 2022 > 2:00pm - 2:20pm
+```
 (let me know if you want a time frame added)
 
-I have never had a case where Jingle spawns outside of his predicted acre
-(outside of him walking away), I'd like to know if anyone ever gets a different acre
+The red circle is only a prediction, it will not always be accurate.
+The acre that his prediction is in will be correct 95% of the time.
+--------------------------------
 
-Focus on the weak links of golden watering can acres.
-The closer an acre is to 95, the bigger impact it will have on odds.
-I feel like it is worth it to do a 14 day skip (for the category focused on it at least)
+------------------------------
+FINAL
+
+This program does not have a built in screenshot function.
+You will need to use "AC Capture Tool" or TownCapture.
+
+https://github.com/hey-Ed/AC-Capture-Tool/releases - AC Capture Tool by Ed (better for the most consistent screenshots)
+https://www.speedrun.com/accf/resources/sdpj5 - TownCapture by esmie
+
+
+
+-------------------
+DOWNLOAD
+-------------------
+[Latest Release](https://github.com/sptaln/ACCF-Tools/releases/latest)
+If jingle is not in the predicted acre, he should always be on the same row.
 
 Tell me if you find any bugs or get an unseeded map inside of the correct timezone Ty
+-----------------
