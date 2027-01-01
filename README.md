@@ -140,5 +140,3 @@ You will need to use an option below:
 DOWNLOAD
 -------------------
 [Latest Release](https://github.com/sptaln/ACCF-Tools/releases/latest)
-
-Tell me if you find any bugs or get an unseeded map inside of the correct timezone Ty
